@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Hi there, I'm Jesus</title>
+  <desc id="description">Beige and green GitHub profile banner for an aspiring software developer focused on automation, Python, and artificial intelligence.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf4e8"/>
+      <stop offset="1" stop-color="#eee0c8"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#254936" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect x="18" y="18" width="1164" height="324" rx="34" fill="url(#background)" stroke="#4f8a5b" stroke-width="4" filter="url(#shadow)"/>
+  <rect x="38" y="38" width="1124" height="284" rx="25" fill="none" stroke="#9fbd8f" stroke-width="2" stroke-dasharray="8 11"/>
+
+  <!-- Decorative programming symbols -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#2f6f4e" stroke-width="10">
+      <path d="M145 105 93 151l52 46"/>
+      <path d="m214 105 52 46-52 46"/>
+      <path d="m192 91-34 121"/>
+    </g>
+
+    <g stroke="#78a866" stroke-width="7">
+      <path d="M77 252h64l20 20h76"/>
+      <circle cx="77" cy="252" r="10" fill="#fbf4e8"/>
+      <circle cx="237" cy="272" r="10" fill="#fbf4e8"/>
+    </g>
+
+    <g stroke="#356f52" stroke-width="8">
+      <path d="M1012 91c-27 0-27 22-27 37s-12 23-27 23c15 0 27 8 27 23s0 37 27 37"/>
+      <path d="M1087 91c27 0 27 22 27 37s12 23 27 23c-15 0-27 8-27 23s0 37-27 37"/>
+    </g>
+
+    <g stroke="#83ad72" stroke-width="6">
+      <rect x="1000" y="245" width="116" height="50" rx="10"/>
+      <path d="m1028 260 14 10-14 10M1057 280h25"/>
+    </g>
+
+    <g fill="#4f8a5b" stroke="none">
+      <circle cx="77" cy="78" r="7"/>
+      <circle cx="109" cy="78" r="7" opacity="0.7"/>
+      <circle cx="141" cy="78" r="7" opacity="0.45"/>
+      <circle cx="1054" cy="68" r="6"/>
+      <circle cx="1081" cy="68" r="6" opacity="0.7"/>
+      <circle cx="1108" cy="68" r="6" opacity="0.45"/>
+    </g>
+  </g>
+
+  <!-- Main copy -->
+  <g text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="600" y="116" fill="#244c35" font-size="22" font-weight="700" letter-spacing="6">HI THERE</text>
+    <text x="600" y="181" fill="#173d2b" font-size="54" font-weight="800" letter-spacing="1">I'M JESUS</text>
+    <text x="600" y="226" fill="#416f50" font-size="23" font-weight="650" letter-spacing="2.5">ASPIRING SOFTWARE DEVELOPER</text>
+    <text x="600" y="268" fill="#2f6043" font-size="18" font-weight="600" letter-spacing="3">AUTOMATION  ·  PYTHON  ·  AI</text>
+    <text x="600" y="304" fill="#627563" font-size="16" font-style="italic">Building practical tools to solve real-world problems.</text>
+  </g>
+</svg>
