@@ -1,9 +1,14 @@
-<div align="center">
+
   
-# Hi there! I'm JESUS 💃
+<p align="center">
+  <img
+    src="./hi-there-card.svg"
+    alt="Hi there, I'm Jesus — Aspiring Software Developer"
+    width="100%"
+  >
+</p>
 
-### Aspiring Software Developer | Automation · Python · AI
-
+<div align="center">
 *Endlessly curious, an **Artist** and **Philosopher**, and currently training in **Full-Stack development** and **AI**. I build projects with a practical focus: solving real-world problems, automating processes, and making technology more accessible in everyday life.*
 
 **I´m new here so all constructive contributions and collaboration proposals are welcome!** 😄
