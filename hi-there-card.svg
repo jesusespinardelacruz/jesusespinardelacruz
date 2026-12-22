@@ -1,60 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-  <title id="title">Hi there, I'm Jesus</title>
-  <desc id="description">Beige and green GitHub profile banner for an aspiring software developer focused on automation, Python, and artificial intelligence.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jesús Espinar — Software Developer</title>
+  <desc id="desc">Professional dark editorial-style banner with a geometric diagram, showing Python, JavaScript, SQL and web development skills.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fbf4e8"/>
-      <stop offset="1" stop-color="#eee0c8"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101d28"/>
+      <stop offset="58%" stop-color="#14252d"/>
+      <stop offset="100%" stop-color="#1c3439"/>
     </linearGradient>
-    <filter id="shadow" x="-10%" y="-20%" width="120%" height="140%">
-      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#254936" flood-opacity="0.16"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c0e0c3"/>
+      <stop offset="100%" stop-color="#78bfb0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20363d" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#152b33" stop-opacity=".92"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#d6e4dd" stroke-opacity=".055" stroke-width="1" />
+    </pattern>
+    <filter id="shadow" x="-25%" y="-35%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="13"/>
     </filter>
   </defs>
 
-  <rect x="18" y="18" width="1164" height="324" rx="34" fill="url(#background)" stroke="#4f8a5b" stroke-width="4" filter="url(#shadow)"/>
-  <rect x="38" y="38" width="1124" height="284" rx="25" fill="none" stroke="#9fbd8f" stroke-width="2" stroke-dasharray="8 11"/>
+  <rect x="0" y="0" width="1200" height="360" rx="24" fill="url(#bg)" />
+  <rect x="0" y="0" width="1200" height="360" rx="24" fill="url(#grid)" />
+  <path d="M 18 305 H 1182" stroke="#d7e9dc" stroke-opacity=".13" stroke-width="1"/>
+  <rect x="52" y="47" width="7" height="7" rx="2" fill="#8ac5a5"/>
+  <text x="71" y="55" font-size="13" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="3" fill="#a6cfbb">BUILDING WHAT MATTERS</text>
 
-  <!-- Decorative programming symbols -->
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#2f6f4e" stroke-width="10">
-      <path d="M145 105 93 151l52 46"/>
-      <path d="m214 105 52 46-52 46"/>
-      <path d="m192 91-34 121"/>
-    </g>
+  <text x="49" y="139" font-size="59" font-weight="700" font-family="Arial, Helvetica, sans-serif" letter-spacing="-2" fill="#f5f5ec">Jesús Espinar<tspan fill="#a5d7bd">.</tspan></text>
+  <text x="52" y="188" font-size="26" font-weight="500" font-family="Arial, Helvetica, sans-serif" fill="#d5e0dc">Software Developer <tspan fill="#b2c9c1">/</tspan> Multidisciplinary Thinker</text>
+  <text x="53" y="229" font-size="17" font-family="Arial, Helvetica, sans-serif" fill="#9fbab2">Creating useful tools for people, processes and businesses.</text>
 
-    <g stroke="#78a866" stroke-width="7">
-      <path d="M77 252h64l20 20h76"/>
-      <circle cx="77" cy="252" r="10" fill="#fbf4e8"/>
-      <circle cx="237" cy="272" r="10" fill="#fbf4e8"/>
-    </g>
-
-    <g stroke="#356f52" stroke-width="8">
-      <path d="M1012 91c-27 0-27 22-27 37s-12 23-27 23c15 0 27 8 27 23s0 37 27 37"/>
-      <path d="M1087 91c27 0 27 22 27 37s12 23 27 23c-15 0-27 8-27 23s0 37-27 37"/>
-    </g>
-
-    <g stroke="#83ad72" stroke-width="6">
-      <rect x="1000" y="245" width="116" height="50" rx="10"/>
-      <path d="m1028 260 14 10-14 10M1057 280h25"/>
-    </g>
-
-    <g fill="#4f8a5b" stroke="none">
-      <circle cx="77" cy="78" r="7"/>
-      <circle cx="109" cy="78" r="7" opacity="0.7"/>
-      <circle cx="141" cy="78" r="7" opacity="0.45"/>
-      <circle cx="1054" cy="68" r="6"/>
-      <circle cx="1081" cy="68" r="6" opacity="0.7"/>
-      <circle cx="1108" cy="68" r="6" opacity="0.45"/>
-    </g>
+  <g transform="translate(52,263)" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1">
+    <rect x="0" y="0" width="93" height="29" rx="14.5" fill="#a5d7bd" fill-opacity=".13" stroke="#a5d7bd" stroke-opacity=".28"/>
+    <text x="46.5" y="19" text-anchor="middle" fill="#bee5cd">PYTHON</text>
+    <rect x="103" y="0" width="124" height="29" rx="14.5" fill="#a5d7bd" fill-opacity=".10" stroke="#a5d7bd" stroke-opacity=".25"/>
+    <text x="165" y="19" text-anchor="middle" fill="#bee5cd">JAVASCRIPT</text>
+    <rect x="237" y="0" width="62" height="29" rx="14.5" fill="#a5d7bd" fill-opacity=".10" stroke="#a5d7bd" stroke-opacity=".25"/>
+    <text x="268" y="19" text-anchor="middle" fill="#bee5cd">SQL</text>
+    <rect x="309" y="0" width="179" height="29" rx="14.5" fill="#a5d7bd" fill-opacity=".10" stroke="#a5d7bd" stroke-opacity=".25"/>
+    <text x="398.5" y="19" text-anchor="middle" fill="#bee5cd">WEB &amp; AUTOMATION</text>
   </g>
 
-  <!-- Main copy -->
-  <g text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="600" y="116" fill="#244c35" font-size="22" font-weight="700" letter-spacing="6">HI THERE</text>
-    <text x="600" y="181" fill="#173d2b" font-size="54" font-weight="800" letter-spacing="1">I'M JESUS</text>
-    <text x="600" y="226" fill="#416f50" font-size="23" font-weight="650" letter-spacing="2.5">ASPIRING SOFTWARE DEVELOPER</text>
-    <text x="600" y="268" fill="#2f6043" font-size="18" font-weight="600" letter-spacing="3">AUTOMATION  ·  PYTHON  ·  AI</text>
-    <text x="600" y="304" fill="#627563" font-size="16" font-style="italic">Building practical tools to solve real-world problems.</text>
+  <!-- An abstract systems diagram: a human-centred idea turned into software. -->
+  <g opacity=".55">
+    <circle cx="1008" cy="180" r="140" fill="#73a997" fill-opacity=".16" filter="url(#shadow)"/>
+    <circle cx="1033" cy="175" r="116" fill="none" stroke="#a0cdbb" stroke-opacity=".17" stroke-dasharray="3 9" stroke-width="1.5"/>
+    <circle cx="1033" cy="175" r="88" fill="none" stroke="#a0cdbb" stroke-opacity=".2" stroke-width="1"/>
   </g>
+  <g stroke="#8bbfac" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M 876 182 H 934" stroke-opacity=".48"/>
+    <path d="M 980 182 H 1048" stroke-opacity=".7"/>
+    <path d="M 1094 182 H 1151" stroke-opacity=".48"/>
+    <path d="M 957 160 V 116 H 1025" stroke-opacity=".45"/>
+    <path d="M 1072 203 V 246 H 1013" stroke-opacity=".45"/>
+  </g>
+  <g>
+    <rect x="849" y="163" width="59" height="38" rx="12" fill="#1f3a40" stroke="#77b09b" stroke-opacity=".6"/>
+    <text x="878.5" y="186" text-anchor="middle" fill="#c1e6ce" font-family="Consolas, Menlo, monospace" font-size="13">idea</text>
+    <rect x="931" y="145" width="65" height="74" rx="16" fill="url(#panel)" stroke="#8ecab3" stroke-opacity=".82"/>
+    <text x="963.5" y="188" text-anchor="middle" fill="#b4e1c4" font-family="Consolas, Menlo, monospace" font-size="25" font-weight="700">{ }</text>
+    <rect x="1044" y="145" width="72" height="74" rx="16" fill="#b1dcbf" fill-opacity=".15" stroke="#aadbc6" stroke-opacity=".85"/>
+    <path d="M 1060 182 l 10 10 23 -25" stroke="#a9e0bc" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="1024" cy="116" r="6" fill="#c8ae7e"/>
+    <circle cx="1013" cy="246" r="6" fill="#a9dac0"/>
+    <circle cx="1151" cy="182" r="4" fill="#86bdab"/>
+    <circle cx="826" cy="108" r="3" fill="#c7aa83"/>
+    <circle cx="1151" cy="88" r="4" fill="#86bdab"/>
+    <circle cx="833" cy="256" r="4" fill="#86bdab"/>
+  </g>
+  <text x="971" y="281" fill="#83afa5" font-size="12" font-family="Consolas, Menlo, monospace" letter-spacing="3" text-anchor="middle">IDEA → CODE → IMPACT</text>
+  <text x="1151" y="329" fill="#6e8f89" text-anchor="end" font-size="11" font-family="Consolas, Menlo, monospace">PORTFOLIO / 2026</text>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="23.5" fill="none" stroke="#fff" stroke-opacity=".09"/>
 </svg>
